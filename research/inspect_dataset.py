@@ -12,7 +12,10 @@ with zipfile.ZipFile(ZIP) as z:
     csvs = [n for n in names if n.lower().endswith(".csv")]
     wanted = next((n for n in csvs if Path(n).name.lower() == "alltrain.csv"), None)
     if wanted is None:
-        print("ERROR: alltrain.csv not found; CSV members:", csvs)
+        wanted = next((n for n in csvs if Path(n).name.lower() == "alltest.csv"), None)
+        print("FILENAME_MISMATCH: alltrain.csv absent; using archive member:", wanted)
+    if wanted is None:
+        print("ERROR: no supported training CSV found; CSV members:", csvs)
         sys.exit(2)
     z.extract(wanted, ".")
     csv_path = Path(wanted)
@@ -54,3 +57,7 @@ print("FUTURE_NAME_CANDIDATES", [str(c) for c in df.columns if future_pat.search
 print("TIME_NAME_CANDIDATES", [str(c) for c in df.columns if time_pat.search(str(c))])
 print("DUPLICATE_COLUMNS", list(df.columns[df.columns.duplicated()]))
 print("DUPLICATE_ROWS", int(df.duplicated().sum()))
+print("HEAD", df.head(3).to_json(orient="records", date_format="iso"))
+print("TAIL", df.tail(3).to_json(orient="records", date_format="iso"))
+print("MISSINGNESS_TOP30", json.dumps(df.isna().mean().sort_values(ascending=False).head(30).to_dict(), default=str))
+
