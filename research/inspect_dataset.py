@@ -3,24 +3,21 @@ import zipfile, re, json, sys
 import numpy as np
 import pandas as pd
 
-ZIP = Path("alltest.zip")
+ZIP = Path("source/alltrain.zip")
 if not ZIP.exists():
-    raise FileNotFoundError("alltest.zip not found in repository checkout")
+    raise FileNotFoundError(f"Latest main-branch archive not found: {ZIP}")
 with zipfile.ZipFile(ZIP) as z:
     names = z.namelist()
+    print("ARCHIVE", str(ZIP), "BYTES", ZIP.stat().st_size)
     print("ZIP_MEMBERS", json.dumps([(n, z.getinfo(n).file_size) for n in names]))
     csvs = [n for n in names if n.lower().endswith(".csv")]
-    wanted = next((n for n in csvs if Path(n).name.lower() == "alltrain.csv"), None)
+    wanted = next((n for n in csvs if Path(n).name.lower() == "alltest.csv"), None)
     if wanted is None:
-        wanted = next((n for n in csvs if Path(n).name.lower() == "alltest.csv"), None)
-        print("FILENAME_MISMATCH: alltrain.csv absent; using archive member:", wanted)
-    if wanted is None:
-        print("ERROR: no supported training CSV found; CSV members:", csvs)
+        print("ERROR: required alltest.csv not found; CSV members:", csvs)
         sys.exit(2)
-    z.extract(wanted, ".")
-    csv_path = Path(wanted)
-
-df = pd.read_csv(csv_path, low_memory=False)
+    print("USING_CSV_MEMBER", wanted, "BYTES", z.getinfo(wanted).file_size)
+    with z.open(wanted) as fh:
+        df = pd.read_csv(fh, low_memory=False)
 print("SHAPE", df.shape)
 print("COLUMNS", json.dumps(list(df.columns), ensure_ascii=False))
 print("DTYPES", json.dumps({str(c): str(t) for c, t in df.dtypes.items()}, ensure_ascii=False))
