@@ -1,56 +1,56 @@
     97  DocuBox.HD.fr
-    96  6a1610bebdf296985fd95603-5fd115b8b7ef8d002dcf1817
     95  AWE.A.Wealth.of.Entertainment.HD.us2
-    95  Outdoor.America.Field.and.Stream.us2
-    84  GREAT!.romance.uk
-    74  KQED-DT.us_locals1
-    68  CRIME.+.INVESTIGATION.at
-    64  41a03e0853d45c06bdfdedc5d26b78d8
-    62  483af83e821059b8b3f0825ae2d43e31
+    95  6a1610bebdf296985fd95603-5fd115b8b7ef8d002dcf1817
+    93  Outdoor.America.Field.and.Stream.us2
+    83  GREAT!.romance.uk
+    77  KQED-DT.us_locals1
+    75  CRIME.+.INVESTIGATION.at
+    68  483af83e821059b8b3f0825ae2d43e31
+    58  Vice.us2
     58  6a1610bebdf296985fd95603-63d6f6c5a9e88ee909e7ee1f
-    56  Vice.us2
     54  Music.Box.Dance.cz
-    54  Music.Box.cz
     54  Music.Box.Hits.cz
-    51  Trace.Urban.fr
-    49  647f8d22a2fc3fadb4721685-6308fa9c0417b7074a4ad959
-    48  0141916713c53d074650f14e2c9ff61e
-    45  647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154
-    44  6a1610bebdf296985fd95603-6668b2b5e4f56766e556a413
-    37  65d92a8c8b24c80008e285c0
-    36  6a1610bebdf296985fd95603-68fafe0dae4af1c7478fbeec
-    33  Starz.Cinema.HD.us2
+    51  647f8d22a2fc3fadb4721685-6308fa9c0417b7074a4ad959
+    51  41a03e0853d45c06bdfdedc5d26b78d8
+    49  0141916713c53d074650f14e2c9ff61e
+    45  608049aefa2b8ae93c2c3a63-6623c8ffed4918437ed56ec4
+    45  6a1610bebdf296985fd95603-6668b2b5e4f56766e556a413
+    44  647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154
+    43  Trace.Urban.fr
     33  65b923f90cb1a100088a03ab
-    31  Cinemax.Hits.us2
-    31  eb1dbd690001553eacdf32d7b155b933
-    30  608049aefa2b8ae93c2c3a63-6623c8ffed4918437ed56ec4
-    29  Showtime.Next.HD.us2
-    28  54ff7ba69222cb1c2624c584
-    27  64305451fc3be5947773c339-664e9d95e8824b0c34762787
-    27  647f8d22a2fc3fadb4721685-66be8cd4871131188099527e
-    27  6a1610bebdf296985fd95603-62f42e6cad0081c6ef405723
-    24  647f8d22a2fc3fadb4721685-5efe1de7e0b3f5003f5d9f8e
-    21  697140a85d851f5e69414688-669994d717c9985deeb74e3b
-    20  647f8d22a2fc3fadb4721685-6889430a3b7708975e7c07e3
-    20  5e7cb84a172a0f0007da69e4
-    18  6430aa45fc3be5947780904e-6720049929bcfe7b69d4feff
-    16  ATAJ0500428A
-    15  64305451fc3be5947773c339-6448b4e8af92c31f4a190c25
-    15  66df8a29b25d2b0008fc5fe0
-    12  GBBA220000751
-    12  XITE.nl
-    12  GB400003BM
-     9  GB3200006AZ
-     8  ATBD800001VA
-     7  CMC.fr
-     7  IN8000186A
-     7  CGTN-Documentary.fr
-     6  DEBC4700004VZ
+    33  6a1610bebdf296985fd95603-62f42e6cad0081c6ef405723
+    31  Starz.Cinema.HD.us2
+    30  Cinemax.Hits.us2
+    30  Showtime.Next.HD.us2
+    30  eb1dbd690001553eacdf32d7b155b933
+    30  6430aa45fc3be5947780904e-6720049929bcfe7b69d4feff
+    29  65d92a8c8b24c80008e285c0
+    26  647f8d22a2fc3fadb4721685-66be8cd4871131188099527e
+    26  64305451fc3be5947773c339-664e9d95e8824b0c34762787
+    23  Music.Box.cz
+    23  5e7cb84a172a0f0007da69e4
+    22  54ff7ba69222cb1c2624c584
+    22  647f8d22a2fc3fadb4721685-5efe1de7e0b3f5003f5d9f8e
+    21  647f8d22a2fc3fadb4721685-6889430a3b7708975e7c07e3
+    21  64305451fc3be5947773c339-6448b4e8af92c31f4a190c25
+    19  XITE.nl
+    17  66df8a29b25d2b0008fc5fe0
+    17  697140a85d851f5e69414688-669994d717c9985deeb74e3b
+    12  6a1610bebdf296985fd95603-68fafe0dae4af1c7478fbeec
+    12  ATAJ0500428A
+    11  GBBA220000751
+     9  GB400003BM
+     9  ATBD800001VA
+     8  GB3200006AZ
+     7  DEBC4700004VZ
+     6  IN8000186A
+     5  CA400004SM
      4  USBD1200007FE
-     3  CA400004SM
      1  6430aa45fc3be5947780904e-6827c34ca5c6e573c6904444
+     0  CGTN-Documentary.fr
+     0  CMC.fr
 
-covered: 51/51   zero-programme: 0
+covered: 49/51   zero-programme: 2
 
 player header:
 #EXTM3U url-tvg="URL_OF_epg.xml.gz" x-tvg-url="URL_OF_epg.xml.gz"
